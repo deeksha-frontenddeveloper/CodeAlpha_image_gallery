@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 3D Background -->
+<div class="bg-animation"></div>
+
+<div class="container">
+  <h1>Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('nature')">Nature</button>
+    <button onclick="filterSelection('tech')">Tech</button>
+    <button onclick="filterSelection('people')">People</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+
+    <!-- Nature -->
+    <div class="box nature">
+      <img src="nature1.jpg">
+    </div>
+    <div class="box nature">
+      <img src="nature2.jpg">
+    </div>
+
+    <!-- Tech -->
+    <div class="box tech">
+      <img src="tech1.jpg">
+    </div>
+    <div class="box tech">
+      <img src="tech2.jpg">
+    </div>
+
+    <!-- People -->
+    <div class="box people">
+      <img src="people1.jpg">
+    </div>
+    <div class="box people">
+      <img src="people2.jpg">
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
